@@ -828,6 +828,139 @@ a.nav-cta:hover {
   color: var(--ink);
 }
 
+/* Careers page */
+.page-careers .site-header {
+  mix-blend-mode: normal;
+  background: linear-gradient(180deg, rgba(7, 19, 22, 0.85), transparent);
+}
+
+.career-intro {
+  padding: clamp(2.5rem, 6vh, 3.5rem) clamp(1.25rem, 5vw, 4rem) 0;
+  scroll-margin-top: 4.5rem;
+}
+
+.career-intro h2,
+.dream-intro h2 {
+  margin: 0;
+  max-width: 18ch;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 4.2vw, 2.8rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.dream-intro {
+  padding-top: clamp(4rem, 10vh, 6rem);
+  border-top: 1px solid rgba(235, 228, 214, 0.1);
+  margin-top: 1rem;
+}
+
+.careers-list {
+  padding-bottom: 1rem;
+}
+
+.career {
+  padding: clamp(2.5rem, 6vh, 3.75rem) clamp(1.25rem, 5vw, 4rem);
+  scroll-margin-top: 4.5rem;
+}
+
+.career:nth-child(even) {
+  background: rgba(14, 38, 44, 0.35);
+}
+
+.career-inner {
+  max-width: 44rem;
+}
+
+.career-tag {
+  margin: 0 0 0.55rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--copper);
+}
+
+.career h3 {
+  margin: 0 0 0.85rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.career-why {
+  margin: 0 0 1.5rem;
+  max-width: 48ch;
+  color: rgba(235, 228, 214, 0.74);
+}
+
+.career-facts {
+  margin: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.career-facts div {
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(235, 228, 214, 0.12);
+}
+
+.career-facts dt {
+  margin: 0 0 0.25rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sage);
+}
+
+.career-facts dd {
+  margin: 0;
+  color: rgba(235, 228, 214, 0.86);
+}
+
+.pathway {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.15rem;
+}
+
+.pathway li {
+  display: grid;
+  gap: 0.3rem;
+  padding-left: 1rem;
+  border-left: 2px solid rgba(156, 184, 154, 0.55);
+}
+
+.pathway-step {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mist);
+}
+
+.pathway strong {
+  font-weight: 500;
+  color: var(--bone);
+}
+
+.pathway li > span:last-child {
+  color: rgba(235, 228, 214, 0.72);
+  font-size: 0.95rem;
+}
+
+.career-note {
+  margin: 1.5rem 0 0;
+  padding: 1rem 0 0;
+  border-top: 1px solid rgba(212, 132, 74, 0.28);
+  max-width: 48ch;
+  color: rgba(235, 228, 214, 0.7);
+  font-size: 0.95rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

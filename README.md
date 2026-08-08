@@ -6,6 +6,7 @@ A calm discovery site for people in recovery who feel stuck — practical career
 
 - `/` — path discovery quiz
 - `/struggles.html` — common recovery struggles with encouraging solutions
+- `/careers.html` — second-chance careers plus education maps for longer-goal jobs
 
 ## Run locally
 

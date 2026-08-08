@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wayfind — Rebuild a direction that fits</title>
+    <meta
+      name="description"
+      content="For people in recovery who feel stuck: find practical careers and hobbies that give your days a reason again."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Sora:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" data-reset>
+        <span class="brand-mark" aria-hidden="true"></span>
+        Wayfind
+      </a>
+      <nav class="site-nav">
+        <a href="#how">How it works</a>
+        <button type="button" class="nav-cta" data-start>Begin</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <div class="hero-wash"></div>
+          <div class="hero-orb hero-orb-a"></div>
+          <div class="hero-orb hero-orb-b"></div>
+          <div class="horizon"></div>
+          <div class="path"></div>
+        </div>
+
+        <div class="hero-copy">
+          <p class="brand-lockup">Wayfind</p>
+          <h1 id="hero-title">Sobriety got you here.<br />Now what?</h1>
+          <p class="hero-lede">
+            If addiction ate the plot and you can’t picture a future, start
+            smaller: notice what still pulls you — then try one honest next step.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" data-start>
+              Find a next step
+            </button>
+            <a class="btn btn-ghost" href="#how">See how it works</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="how" id="how" aria-labelledby="how-title">
+        <div class="section-inner">
+          <h2 id="how-title">Built for people rebuilding</h2>
+          <p class="section-lede">
+            No shame, no lifelong verdicts. Just gut-level questions, then
+            careers and hobbies that are realistic when you’re starting over —
+            structured, useful, and kinder to a recovering brain.
+          </p>
+          <ol class="steps">
+            <li>
+              <span class="step-num">01</span>
+              <span class="step-text">Answer prompts about energy, empty time, and what kind of day you can actually handle.</span>
+            </li>
+            <li>
+              <span class="step-num">02</span>
+              <span class="step-text">See the pull directions that keep showing up underneath the fog.</span>
+            </li>
+            <li>
+              <span class="step-num">03</span>
+              <span class="step-text">Leave with second-chance-friendly work ideas, sober hobbies, and one small experiment.</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section
+        class="quiz"
+        id="quiz"
+        aria-labelledby="quiz-title"
+        hidden
+      >
+        <div class="section-inner quiz-shell">
+          <div class="quiz-progress" aria-hidden="true">
+            <div class="quiz-progress-bar" id="progress-bar"></div>
+          </div>
+          <p class="quiz-meta" id="quiz-meta">Question 1 of 8</p>
+          <h2 id="quiz-title" class="quiz-question"></h2>
+          <div class="quiz-options" id="quiz-options" role="group"></div>
+        </div>
+      </section>
+
+      <section
+        class="results"
+        id="results"
+        aria-labelledby="results-title"
+        hidden
+      >
+        <div class="section-inner results-shell">
+          <p class="results-kicker">Your rebuild map</p>
+          <h2 id="results-title" class="results-title"></h2>
+          <p class="results-summary" id="results-summary"></p>
+
+          <div class="traits" id="traits" aria-label="Top directions"></div>
+
+          <div class="result-columns">
+            <section class="result-block" aria-labelledby="careers-title">
+              <h3 id="careers-title">Work paths worth trying</h3>
+              <ul id="careers-list"></ul>
+            </section>
+            <section class="result-block" aria-labelledby="hobbies-title">
+              <h3 id="hobbies-title">Sober hobbies to fill the hours</h3>
+              <ul id="hobbies-list"></ul>
+            </section>
+          </div>
+
+          <aside class="experiment" aria-labelledby="experiment-title">
+            <h3 id="experiment-title">Your first experiment</h3>
+            <p id="experiment-text"></p>
+          </aside>
+
+          <div class="results-actions">
+            <button type="button" class="btn btn-primary" data-reset>
+              Take it again
+            </button>
+            <button type="button" class="btn btn-ghost" id="share-btn">
+              Copy my results
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Wayfind is a starting signal, not treatment advice. If you need support
+        now, call or text <a href="tel:988">988</a>, or SAMHSA’s helpline at
+        <a href="tel:18006624357">1-800-662-4357</a>.
+      </p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+      Results copied
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

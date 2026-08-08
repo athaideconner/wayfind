@@ -1,0 +1,10 @@
+{
+  "name": "Wayfind",
+  "terminals": [
+    {
+      "name": "web",
+      "command": "python3 -m http.server 5173 --bind 127.0.0.1"
+    }
+  ],
+  "ports": [5173]
+}
